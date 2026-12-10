@@ -17,6 +17,9 @@ body {
 .home-text {
     flex: 1;
 }
+.home-link {
+    color: #000000;
+}
 
 .home img {
     flex: 1;
@@ -48,7 +51,7 @@ nav {
 }
 
 nav a {
-    color: #FFEFD5;
+    color: #000000;
     font-weight: bold;
     padding: 8px 12px;
 }
